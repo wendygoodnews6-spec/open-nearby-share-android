@@ -35,6 +35,6 @@ android {
 
 dependencies {
     implementation(
-        "com.google.protobuf:protobuf-javalite:3.25.3"
-    )
+        "com.google.protobuf:protobuf-javalite:3.25.3") 
+      implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")  )
 }
