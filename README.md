@@ -10,4 +10,4 @@ Standalone Quick Share / Nearby Share ## Goals
 ## Status
 
 Early development. Android, without GMSCore or microG
-Debug APK builds with GitHub Actions.
+Debug APK builds with GitHub Actions.Build workflow: Build APK
